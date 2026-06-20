@@ -1,0 +1,17 @@
+# Account Security Review
+
+| Account | MFA Enabled | Strong Password | Recovery Email |
+|----------|------------|----------------|---------------|
+| Google | Yes | Yes | Yes |
+| GitHub | Yes | Yes | Yes |
+| LinkedIn | Yes | Yes | Yes |
+
+## Findings
+
+All reviewed accounts use strong passwords.
+Multi-Factor Authentication is enabled on all accounts.
+Recovery email addresses are configured for account recovery.
+
+## Recommendation
+
+Continue using MFA and update passwords regularly.

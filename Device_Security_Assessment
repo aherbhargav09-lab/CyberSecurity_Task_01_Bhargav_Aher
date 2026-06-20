@@ -1,0 +1,19 @@
+# Device Security Assessment
+
+## System Information
+
+| Item                | Status            |
+| ------------------- | ----------------- |
+| Operating System    | Kali Linux        |
+| OS Version          | Kali Linux 2026.2 |
+| System Updated      | Yes               |
+| Antivirus Installed | No                |
+| Firewall Enabled    | Yes               |
+
+## Security Assessment
+
+The system is running Kali Linux 2026.2. The operating system is updated with the latest security patches. Firewall protection is enabled to help prevent unauthorized network access. Screenshots of the operating system version, update status, and firewall status have been included in the repository.
+
+## Conclusion
+
+The device has basic security controls enabled. Regular updates and firewall monitoring should continue to maintain security.
